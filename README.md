@@ -2,7 +2,7 @@
 
 **Ensayo coral accesible con voz sintética.** Corole convierte una partitura coral en voces cantadas con su letra, para que cada estudiante escuche y practique su parte. Fue creada pensando en estudiantes con discapacidad visual o baja visión de la Universidad Nacional de Música (Lima, Perú), y sirve a cualquier corista que quiera estudiar su voz fuera del ensayo.
 
-**Usar en línea:** https://tecnologia-accesible.github.io/corole/
+**Usar en línea:** https://soluciones-accesibles.github.io/corole/
 
 ## Qué hace
 
